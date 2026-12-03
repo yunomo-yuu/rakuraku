@@ -49,13 +49,33 @@
       .rakurun-stamp { margin: 0 20px 56px; padding: 24px 20px; grid-template-columns: minmax(0, 1fr); gap: 22px; text-align: center; }
       .rakurun-stamp img { width: 144px; margin: auto; }
     }
+    .rakuraku-gift { margin: 0 8vw 48px; padding: clamp(16px, 3vw, 32px); display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; gap: clamp(14px, 3vw, 36px); border: 1px solid var(--line, #d9cadf); border-radius: 26px 10px 26px 10px; background: #f9f2fa; color: #36314f; }
+    .rakuraku-gift .rakuraku-gift-kicker { margin: 0 0 8px; color: #694684; font-size: 12px; letter-spacing: .08em; }
+    .rakuraku-gift h2 { margin: 0 0 10px; font: 500 clamp(20px, 2.5vw, 30px)/1.45 var(--serif, serif); }
+    .rakuraku-gift-copy p:not(.rakuraku-gift-kicker) { margin: 0 0 12px; font-size: 14px; line-height: 1.8; }
+    .rakuraku-gift-copy a { color: #5c377a; text-decoration: underline; text-underline-offset: 3px; }
+    .rakuraku-gift video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; background: #f4ebf7; }
+    #rakuraku-tools { scroll-margin-top: 88px; }
+    @media (max-width: 720px) { .rakuraku-gift { margin: 0 20px 34px; grid-template-columns: minmax(0, 1fr); } }
   </style>
 </head>
 <body>
   <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">結</span><span><span class="brand-name">らくらく</span><br><span class="brand-sub">けあまねじゃーのどうぐ</span></span></a><a class="header-back" href="index.html">← 玄関へ</a></header>
   <main>
     <section class="room-hero care rakurun-hero"><div class="thread-line"></div><div class="eyebrow">ふたつめのへや・しごとのどうぐ</div><h1>書類の時間を軽くして、<br>人と向き合う時間へ。</h1><p>ケアマネの書類作成を、らくらくに。選んで、入力して、できた文章をいつもの記録ソフトへ。</p><figure class="rakurun"><img src="assets/rakurun.jpeg" alt="らくらくの案内役、らくるん"><figcaption>あんないやくの らくるん</figcaption></figure></section>
-    <section class="care-tools">
+    <section class="rakuraku-gift" aria-labelledby="rakuraku-gift-title">
+      <div class="rakuraku-gift-copy">
+        <p class="rakuraku-gift-kicker">らくらくの小さな贈りもの</p>
+        <h2 id="rakuraku-gift-title">次の誰かにも、らくらくを。</h2>
+        <p>必要なときに、まずは0円から。お返しは自由です。役に立ったら、同じことで困っている人にそっと教えてあげてください。</p>
+        <a href="#rakuraku-tools">書類の道具を選ぶ ↓</a>
+      </div>
+      <video id="rakuraku-gift-video" width="768" height="432" muted playsinline controls preload="metadata" poster="assets/rakuraku-gift-poster.jpg" aria-label="らくるんが贈りものを次の人へ渡す15秒の無音動画">
+        <source src="assets/rakuraku-gift.mp4" type="video/mp4">
+        <a href="assets/rakuraku-gift.mp4">ギフトの動画を見る</a>
+      </video>
+    </section>
+    <section class="care-tools" id="rakuraku-tools">
       <div class="section-head"><h2>今日は、どの記録ですか。</h2><p>モニタリングと予防プランは、ギフトエコノミー（贈与経済）の考え方を取り入れています。月次報告は無料。スマホでもパソコンでも使えます。入力した情報は外部へ送信されません。</p></div>
       <div class="care-grid">
         <article class="care-tool monitoring-choice"><span class="num">01 · まいつきのきろく</span><h2>らくらくモニタリング</h2><p>ギフトエコノミー（贈与経済）の考え方を取り入れています。0円から使えて、お返しは自由です。すっきり版・らくるん版から選べます。</p><div class="care-tool-actions"><a class="rakurun-version" href="rakuraku-price.html">使ってみる →</a></div></article>
@@ -86,6 +106,25 @@
     </aside>
   </main>
   <footer class="site-footer"><a href="index.html">← 玄関へ</a><span>結 ｜ you-no-oto.jp</span></footer>
+  <script>
+    (() => {
+      const video = document.getElementById('rakuraku-gift-video');
+      if (!video || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const playOnce = () => {
+        if (video.currentTime > 0 || !video.paused) return;
+        video.muted = true;
+        const play = video.play();
+        if (play) play.catch(() => {});
+      };
+      if (!('IntersectionObserver' in window)) { playOnce(); return; }
+      const observer = new IntersectionObserver((entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        playOnce();
+      }, { threshold: 0.25 });
+      observer.observe(video);
+    })();
+  </script>
   <script src="motion.js?v=1"></script>
   <script src="site-menu.js?v=1"></script>
   <!-- Cloudflare Web Analytics（閲覧数の計測。ツールページには入れない） -->
