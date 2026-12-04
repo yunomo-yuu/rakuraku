@@ -454,3 +454,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
     translate: none;
   }
 }
+
+/* Kiwi Maru は字幅が広く1〜2文字だけの改行が出やすいため、見出しを一段小さくして行の長さを揃える */
+h1, h2, h3, h4, .principle, .profile-lead { zoom: .9; text-wrap: balance; }
