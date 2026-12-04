@@ -22,7 +22,7 @@
 <meta name="description" content="困りごとを、その人が扱える形に組み替える。タロットと対話を中心に、今感じていることを一緒にほどく結ゆうのチューニングセラピー。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{--paper:#f4f1ea;--ink:#2a2a2e;--kin:#a67c2e;--kin-deep:#8a6522;--kin-light:#f7f2e6;--muted:#6d6a63;--line:#d8d3c6;}
   *{box-sizing:border-box;margin:0;padding:0;}
@@ -32,31 +32,31 @@
   .wrap{max-width:680px;margin:0 auto;padding:0 24px;}
   header{text-align:center;padding:72px 24px 20px;}
   .eyebrow{font-size:12px;letter-spacing:.35em;color:var(--muted);}
-  h1{font-family:"Shippori Mincho",serif;font-weight:600;font-size:clamp(32px,7vw,46px);letter-spacing:.3em;margin:16px 0 8px;text-indent:.3em;}
+  h1{font-family:"Kiwi Maru","Yu Mincho",serif;font-weight:600;font-size:clamp(32px,7vw,46px);letter-spacing:.3em;margin:16px 0 8px;text-indent:.3em;}
   .sub{font-size:13.5px;color:var(--muted);letter-spacing:.14em;}
-  .lead{text-align:center;font-family:"Shippori Mincho",serif;font-size:clamp(18px,4.4vw,23px);line-height:2.1;letter-spacing:.06em;color:#38352f;padding:36px 0 8px;}
+  .lead{text-align:center;font-family:"Kiwi Maru","Yu Mincho",serif;font-size:clamp(18px,4.4vw,23px);line-height:2.1;letter-spacing:.06em;color:#38352f;padding:36px 0 8px;}
   .lead .accent{color:var(--kin);}
   section{padding:34px 0;}
-  h2{font-family:"Shippori Mincho",serif;font-weight:600;font-size:19px;letter-spacing:.16em;text-align:center;color:var(--kin-deep);margin-bottom:20px;}
+  h2{font-family:"Kiwi Maru","Yu Mincho",serif;font-weight:600;font-size:19px;letter-spacing:.16em;text-align:center;color:var(--kin-deep);margin-bottom:20px;}
   h2::after{content:"";display:block;width:30px;height:1px;background:var(--kin);margin:12px auto 0;}
   p.body{font-size:14.5px;color:#3c3a34;margin-bottom:16px;}
   .voice{background:#fff;border:1px solid var(--line);border-left:4px solid var(--kin);padding:26px 26px 22px;margin:8px 0;}
-  .voice .q{font-family:"Shippori Mincho",serif;font-size:clamp(17px,4vw,21px);line-height:1.9;color:#33302a;letter-spacing:.04em;}
+  .voice .q{font-family:"Kiwi Maru","Yu Mincho",serif;font-size:clamp(17px,4vw,21px);line-height:1.9;color:#33302a;letter-spacing:.04em;}
   .voice .who{font-size:12px;color:var(--muted);margin-top:12px;letter-spacing:.1em;}
   .cards{display:flex;flex-direction:column;gap:12px;}
   .card{background:#fdfcf9;border:1px solid var(--line);padding:18px 20px;}
-  .card .t{font-family:"Shippori Mincho",serif;font-weight:600;font-size:15.5px;color:var(--kin-deep);letter-spacing:.06em;margin-bottom:4px;}
+  .card .t{font-family:"Kiwi Maru","Yu Mincho",serif;font-weight:600;font-size:15.5px;color:var(--kin-deep);letter-spacing:.06em;margin-bottom:4px;}
   .card .d{font-size:13.5px;color:#45433d;}
   .menu-item{background:#fff;border:1px solid var(--line);padding:18px 20px;}
   .menu-item + .menu-item{margin-top:12px;}
   .menu-item.primary{border:2px solid var(--kin);background:#fffdf8;}
   .primary-label{display:inline-block;margin-bottom:10px;font-size:12px;letter-spacing:.1em;color:var(--kin-deep);font-weight:700;}
   .m-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px;border-bottom:1px dotted var(--line);padding-bottom:8px;}
-  .m-name{font-family:"Shippori Mincho",serif;font-weight:600;font-size:16px;color:var(--kin-deep);letter-spacing:.06em;}
-  .m-price{font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;color:var(--ink);white-space:nowrap;}
+  .m-name{font-family:"Kiwi Maru","Yu Mincho",serif;font-weight:600;font-size:16px;color:var(--kin-deep);letter-spacing:.06em;}
+  .m-price{font-family:"Kiwi Maru","Yu Mincho",serif;font-weight:700;font-size:19px;color:var(--ink);white-space:nowrap;}
   .m-desc{font-size:13.5px;color:#45433d;line-height:1.9;}
   .m-desc a{color:var(--kin-deep);}
-  .menu-group{font-family:"Shippori Mincho",serif;font-size:13px;color:var(--kin-deep);letter-spacing:.15em;margin:22px 0 10px;}
+  .menu-group{font-family:"Kiwi Maru","Yu Mincho",serif;font-size:13px;color:var(--kin-deep);letter-spacing:.15em;margin:22px 0 10px;}
   .menu-group:first-of-type{margin-top:0;}
   .menu-info{margin-top:18px;padding:16px 18px;background:var(--kin-light);border:1px solid var(--line);font-size:13px;color:#3c3a34;}
   .menu-info p{margin-bottom:8px;}.menu-info p:last-child{margin-bottom:0;}
@@ -82,6 +82,7 @@
   .first-step p{font-size:14px;line-height:1.9;margin-bottom:14px;color:#3c3a34;}
 </style>
 <link rel="stylesheet" href="redesign.css">
+<style>:root{--new-serif:"Kiwi Maru","Yu Mincho","Hiragino Mincho ProN",serif;}</style>
 </head>
 <body>
 <a class="renew-back" href="uranai.html">← 占いの部屋へ</a>
