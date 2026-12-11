@@ -143,6 +143,36 @@ input:focus,select:focus,textarea:focus,button:focus{outline:none;border-color:#
 .output-sec{margin-top:26px;display:none;background:linear-gradient(135deg,#fff,#fffafd);border:1px solid var(--line);border-radius:18px;padding:16px;animation:pop .25s ease}.output-sec.show{display:block}.output-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px;gap:10px}.output-head h2{font-size:.98rem;color:var(--purple-deep);letter-spacing:.04em}
 .copy-btn,.save-btn,.next-btn{border-radius:999px;padding:8px 18px;font:inherit;font-weight:800;cursor:pointer;font-size:.88rem}.copy-btn{background:#fff;border:2px solid var(--purple);color:var(--purple-deep)}.copy-btn.copied{border-color:var(--ok);color:var(--ok)}.save-btn{border:1.5px solid var(--purple);background:var(--purple);color:#fff}.save-btn:hover{opacity:.9}.save-btn.saved{background:var(--ok);border-color:var(--ok)}.next-btn{background:#fff;border:2px solid #a99db1;color:#7d7284}.next-btn:hover{border-color:var(--purple);color:var(--purple-deep)}
 #output{width:100%;min-height:300px;font-family:inherit;font-size:.92rem;line-height:1.8;background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px;background-image:repeating-linear-gradient(transparent,transparent 1.72em,#f0edf5 1.72em,#f0edf5 calc(1.72em + 1px))}
+.taiju-wrap{display:flex;align-items:center;gap:6px}.taiju-wrap input{flex:1;min-width:0}.taiju-unit{font-weight:800;color:var(--muted)}.rec-taiju{display:flex;align-items:center;gap:6px;margin-top:8px;flex-wrap:wrap;font-size:.8rem}.rec-taiju input{width:90px;padding:5px 8px;border-radius:9px;border:1.5px solid #e2d8ea;font:inherit}.rec-taiju button{padding:5px 12px;border-radius:999px;border:1.5px solid var(--purple);background:#fff;color:var(--purple-deep);font-weight:800;font-size:.8rem;cursor:pointer;font-family:inherit}
+.rec-taiju button.rec-taiju-off{border-color:#d9cfe3;color:#8d79a0}
+.miss-toggle{margin:0 0 14px;padding:10px 14px;border:1.5px dashed #e2c9d6;border-radius:14px;background:#fff9fc}
+.miss-box{display:none;border:1.5px solid #e2c9d6;border-radius:18px;padding:16px;margin-bottom:16px;background:linear-gradient(135deg,#fff,#fff6fa)}
+#moni-card.miss .miss-box{display:block}
+#moni-card.miss > fieldset:not(:first-of-type),#moni-card.miss .nm{display:none}
+.miss-title{font-weight:800;color:var(--purple-deep);margin-bottom:4px}
+.miss-note{font-size:.78rem;color:var(--muted);margin:0 0 8px}
+.miss-box textarea{min-height:70px}
+#hyoka-card legend::before{content:none}
+.h-note{font-size:.8rem;color:var(--muted);margin:10px 0 0;line-height:1.7}
+.hg{border:1.5px solid var(--line);border-radius:16px;padding:14px;margin-bottom:14px;background:linear-gradient(135deg,#fff,#fbf8ff)}
+.hg>label,.hg-ngbox>label{margin-top:12px}
+.hg-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hg-title{font-weight:800;color:var(--purple-deep);font-size:1rem}
+.hg-del{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:4px 12px;font:inherit;font-size:.76rem;cursor:pointer}
+.h-out{display:flex;gap:8px;align-items:flex-start}
+.h-out textarea,.h-out input{flex:1;min-width:0}
+.h-out textarea{min-height:70px}
+.h-out-btns{display:flex;flex-direction:column;gap:6px}
+.h-copy,.h-redo{border-radius:999px;padding:6px 12px;font:inherit;font-size:.78rem;font-weight:800;cursor:pointer;white-space:nowrap;background:#fff}
+.h-copy{border:1.5px solid var(--purple);color:var(--purple-deep)}.h-copy.copied{border-color:var(--ok);color:var(--ok)}
+.h-redo{border:1px solid var(--line);color:var(--muted)}
+.h-chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.h-chip{border:1.5px solid #e2d8ea;background:#fff;color:var(--ink);border-radius:999px;padding:5px 11px;font:inherit;font-size:.8rem;cursor:pointer;text-align:left}
+.h-chip.on{background:var(--purple);border-color:var(--purple);color:#fff}
+.h-seg input[type="radio"]{width:18px;height:18px;accent-color:var(--purple)}
+.hg-reason-free{margin-bottom:8px}
+#h-all{width:100%;min-height:260px;font-family:inherit;font-size:.92rem;line-height:1.8;background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px}
+@media(max-width:560px){.tab{padding:9px 11px 7px;font-size:.8rem;letter-spacing:0}.tabs{gap:5px;padding-left:4px}.h-out{flex-direction:column}.h-out-btns{flex-direction:row}}
 .saved-sec{margin-top:30px;display:none}.saved-sec.show{display:block}.saved-note{font-size:.8rem;color:var(--muted);margin:4px 0 12px;line-height:1.7}.clear-all-btn{padding:6px 12px;border-radius:999px;border:1.5px solid var(--danger);background:#fff;color:var(--danger);font-weight:800;font-size:.8rem;cursor:pointer;font-family:inherit}.rec-card{border:1.5px solid #e2d8ea;border-radius:14px;padding:12px 14px;margin-bottom:10px;background:#fcfaff}.rec-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap}.rec-title{font-weight:800;font-size:.85rem;color:var(--purple-deep)}.rec-btns{display:flex;gap:8px}.rec-copy,.rec-del{padding:5px 12px;border-radius:999px;background:#fff;font-weight:800;font-size:.8rem;cursor:pointer;font-family:inherit}.rec-copy{border:1.5px solid var(--purple);color:var(--purple-deep)}.rec-copy.copied{border-color:var(--ok);color:var(--ok)}.rec-del{border:1.5px solid var(--danger);color:var(--danger)}.rec-body{font-size:.8rem;color:#554c5d;white-space:pre-wrap;max-height:80px;overflow:auto;background:#fff;border-radius:9px;padding:8px;border:1px solid #ece5f1}
 footer{margin-top:30px;font-size:.75rem;color:var(--muted);text-align:center;background:rgba(255,255,255,.6);padding:16px;border-radius:18px}footer::before{content:"🌷";display:block;font-size:1.2rem;margin-bottom:5px}
 
@@ -245,7 +275,7 @@ footer{margin-top:30px;font-size:.75rem;color:var(--muted);text-align:center;bac
 <details class="howto">
   <summary>はじめて使う方へ（クリックで開きます）</summary>
   <ol>
-    <li>上のタブで「要介護（居宅）」か「要支援（介護予防）」を選びます。</li>
+    <li>上のタブで「要介護（居宅）」か「要支援（介護予防）」を選びます。予防のサービス評価表の文を作るときは「要支援の評価」タブへ。</li>
     <li><strong>赤い「必須」</strong>が付いた欄を埋めます。「任意」は空欄のままで構いません。</li>
     <li>「記録文を生成」を押すと、下に文章ができます。</li>
     <li>「コピー」を押して、いつもの記録ソフトに貼り付けてください。</li>
@@ -259,22 +289,28 @@ footer{margin-top:30px;font-size:.75rem;color:var(--muted);text-align:center;bac
 <div class="tabs" role="tablist">
   <button class="tab active" id="tab-kaigo" role="tab" aria-selected="true" onclick="setMode('kaigo')">要介護（居宅）</button>
   <button class="tab" id="tab-yoshien" role="tab" aria-selected="false" onclick="setMode('yoshien')">要支援（介護予防）</button>
+  <button class="tab" id="tab-hyoka" role="tab" aria-selected="false" onclick="showHyoka()">要支援の評価</button>
 </div>
 
-<div class="card">
+<div class="card" id="moni-card">
+
+  <div class="miss-toggle check-inline">
+    <label><input type="checkbox" id="miss-on" onchange="toggleMiss()">特段の事情でモニタリングができなかった</label>
+  </div>
 
   <fieldset>
     <legend>基本情報 <span class="req">必須</span></legend>
     <div class="row">
       <div>
-        <label for="date">実施日</label>
+        <label for="date" id="date-label">実施日</label>
         <input type="date" id="date">
       </div>
-      <div>
+      <div class="nm">
         <label for="method">実施方法</label>
         <select id="method">
           <option value="自宅訪問">自宅訪問</option>
           <option value="住宅型有料老人ホーム訪問">住宅型有料老人ホーム訪問</option>
+          <option value="住宅型有料老人ホーム　自室にて">住宅型有料老人ホーム　自室にて</option>
           <option value="サービス事業所訪問">サービス事業所訪問</option>
           <option value="入院先訪問">入院先訪問</option>
           <option value="電話">電話</option>
@@ -282,7 +318,7 @@ footer{margin-top:30px;font-size:.75rem;color:var(--muted);text-align:center;bac
         </select>
       </div>
     </div>
-    <div class="row" style="margin-top:10px;">
+    <div class="row nm" style="margin-top:10px;">
       <div>
         <label for="time-start">開始時刻 <span class="opt">任意</span></label>
         <input type="time" id="time-start">
@@ -292,7 +328,7 @@ footer{margin-top:30px;font-size:.75rem;color:var(--muted);text-align:center;bac
         <input type="time" id="time-end">
       </div>
     </div>
-    <div style="margin-top:10px;">
+    <div class="nm" style="margin-top:10px;">
       <label>面接相手（本人チェック または 家族欄の入力が必須）</label>
       <div class="check-inline">
         <label><input type="checkbox" id="honnin">本人</label>
@@ -302,6 +338,32 @@ footer{margin-top:30px;font-size:.75rem;color:var(--muted);text-align:center;bac
       </div>
     </div>
   </fieldset>
+
+  <div class="miss-box" id="miss-box">
+    <div class="miss-title">モニタリング未実施（特段の事情）</div>
+    <p class="miss-note">認められるのは利用者側のやむを得ない事情だけ。ケアマネ側の都合（多忙など）は入りません。</p>
+    <label>理由</label>
+    <div class="check-inline">
+      <label><input type="radio" name="miss-reason" value="nyuin" checked onchange="toggleMiss()">予測できない入院</label>
+      <label><input type="radio" name="miss-reason" value="kansen" onchange="toggleMiss()">感染症</label>
+    </div>
+    <div id="miss-nyuin" class="row" style="margin-top:10px;">
+      <div><label for="miss-date">入院日 <span class="opt">任意</span></label><input type="date" id="miss-date"></div>
+      <div><label for="miss-hosp">入院先 <span class="opt">任意</span></label><input type="text" id="miss-hosp" placeholder="例：〇〇病院"></div>
+    </div>
+    <div id="miss-kansen" class="row" style="margin-top:10px;display:none;">
+      <div><label for="miss-who">感染したのは</label><select id="miss-who"><option value="本人">本人</option><option value="同居家族">同居家族</option></select></div>
+      <div><label for="miss-byo">病名 <span class="opt">任意</span></label><input type="text" id="miss-byo" placeholder="例：インフルエンザ"></div>
+    </div>
+    <div class="row" style="margin-top:10px;">
+      <div><label for="miss-aite">確認した人 <span class="req">必須</span></label><input type="text" id="miss-aite" list="miss-aite-list" placeholder="選ぶか、直接入力（例：長女）"><datalist id="miss-aite-list"><option value="本人"><option value="夫"><option value="妻"><option value="長男"><option value="長女"><option value="次男"><option value="次女"><option value="病院の相談員"><option value="病院の看護師"><option value="施設の職員"></datalist></div>
+      <div><label for="miss-how">確認の方法</label><select id="miss-how"><option value="電話">電話</option><option value="面会">面会</option><option value="メール">メール</option></select></div>
+    </div>
+    <label for="miss-naiyo" style="margin-top:10px;">確認した内容 <span class="opt">任意</span></label>
+    <textarea id="miss-naiyo" placeholder="例：肺炎の治療中で、状態は落ち着いてきているとのこと。"></textarea>
+    <label for="miss-kongo" style="margin-top:10px;">今後</label>
+    <input type="text" id="miss-kongo">
+  </div>
 
   <fieldset>
     <legend>心身の状況・生活状況 <span class="req">必須</span></legend>
@@ -316,6 +378,15 @@ footer{margin-top:30px;font-size:.75rem;color:var(--muted);text-align:center;bac
       <div>
         <label for="shinshin">具体的な状況（バイタル・ADL・生活の様子など）</label>
         <textarea id="shinshin" placeholder="例：血圧安定。食欲あり。屋内は伝い歩きで移動できている。"></textarea>
+      </div>
+    </div>
+    <div style="margin-top:10px;">
+      <div class="check-inline">
+        <label><input type="checkbox" id="taiju-on" onchange="toggleTaiju()">体重を記録する</label>
+        <span class="opt">任意・あとから追記OK</span>
+      </div>
+      <div id="taiju-box" style="display:none;flex:0 0 220px;max-width:220px;margin-top:8px;">
+        <div class="taiju-wrap"><input type="text" id="taiju" inputmode="decimal" placeholder="例：52.3"><span class="taiju-unit">kg</span></div>
       </div>
     </div>
     <div class="notice" id="henka-note">⚠ 状態変化あり月：短期目標の評価は現実に合わせて必ず手入れ。前月コピペ禁止ゾーンです。</div>
@@ -419,6 +490,38 @@ footer{margin-top:30px;font-size:.75rem;color:var(--muted);text-align:center;bac
 
 </div>
 
+<div class="card" id="hyoka-card" style="display:none">
+
+  <fieldset class="h-fs">
+    <legend>評価期間</legend>
+    <div class="row">
+      <div><label for="h-from">はじまり</label><input type="date" id="h-from"></div>
+      <div><label for="h-to">おわり</label><input type="date" id="h-to"></div>
+    </div>
+    <p class="h-note">予防プランの目標を1本ずつ貼り付けて、達成／未達成と今後の方針を選ぶと、評価表の文ができます。各欄の「コピー」で評価表へ、いちばん下の「まとめてコピー」で経過記録へ貼れます。できた文は自由に書き直せます。</p>
+  </fieldset>
+
+  <div id="h-goals"></div>
+  <button type="button" class="add-btn" onclick="addGoal()">＋ 次の目標を追加</button>
+
+  <fieldset class="h-fs" style="margin-top:16px;">
+    <legend>総合的な方針</legend>
+    <div class="h-out"><textarea id="h-sougou" class="h-auto" placeholder="目標の評価を入れると自動で入ります"></textarea><div class="h-out-btns"><button type="button" class="h-copy" data-target="h-sougou">コピー</button><button type="button" class="h-redo" onclick="redoSougou()">作り直す</button></div></div>
+  </fieldset>
+
+  <div class="output-sec show" style="margin-top:16px;">
+    <div class="output-head">
+      <h2>🎀 まとめ（経過記録用）</h2>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button type="button" class="copy-btn" id="h-all-copy" onclick="copyHyokaAll(this)">まとめてコピー</button>
+        <button type="button" class="next-btn" onclick="clearHyoka()">次の利用者へ（評価をクリア）</button>
+      </div>
+    </div>
+    <textarea id="h-all" readonly></textarea>
+  </div>
+
+</div>
+
 
 <div class="rakurun-guide" id="rakurun-guide" aria-live="polite">
   <div class="rakurun-profile" id="rakurun-profile" role="tooltip">
@@ -478,6 +581,7 @@ const LABELS = {
 
 function setMode(m){
   mode = m;
+  hideHyoka();
   rakurunSay(m==='kaigo' ? '要介護モードだね！<br>今日も一緒にがんばろう♪' : '要支援モードだね！<br>らくるんがお手伝いするよ♪','happy');
   document.getElementById('tab-kaigo').classList.toggle('active', m==='kaigo');
   document.getElementById('tab-yoshien').classList.toggle('active', m==='yoshien');
@@ -578,7 +682,61 @@ function formatDate(v){
   return d.getFullYear() + '年' + (d.getMonth()+1) + '月' + d.getDate() + '日（' + youbi + '）';
 }
 
+var MISS_KONGO = { nyuin:'退院の見込みが立った時点で連絡をもらうよう依頼した。', kansen:'回復後、速やかに訪問する予定。' };
+function toggleMiss(){
+  var on=document.getElementById('miss-on').checked;
+  var card=document.getElementById('moni-card');
+  card.classList.toggle('miss', on);
+  document.getElementById('date-label').textContent = on ? '記録日' : '実施日';
+  var r=document.querySelector('input[name="miss-reason"]:checked').value;
+  document.getElementById('miss-nyuin').style.display = r==='nyuin' ? '' : 'none';
+  document.getElementById('miss-kansen').style.display = r==='kansen' ? '' : 'none';
+  var k=document.getElementById('miss-kongo');
+  if(!k.value || k.value===MISS_KONGO.nyuin || k.value===MISS_KONGO.kansen) k.value=MISS_KONGO[r];
+  if(on) rakurunSay('特段の事情の記録だね。<br>理由と確認したことを残そう','happy');
+}
+function generateMiss(){
+  var dateEl=document.getElementById('date'), aiteEl=document.getElementById('miss-aite');
+  var ok=true;
+  if(!dateEl.value){ markInvalid(dateEl); ok=false; }
+  if(!aiteEl.value.trim()){ markInvalid(aiteEl); ok=false; }
+  if(!ok){
+    rakurunSay('あれれ？<br>まだ入力していないところがあるみたい！','oops');
+    document.getElementById('error-msg').classList.add('show');
+    document.getElementById('output-sec').classList.remove('show');
+    if(firstInvalidEl){ firstInvalidEl.scrollIntoView({behavior:'smooth', block:'center'}); firstInvalidEl.focus(); }
+    return;
+  }
+  var L=LABELS[mode];
+  var r=document.querySelector('input[name="miss-reason"]:checked').value;
+  var flat=function(v){ return String(v||'').replace(/\r?\n+/g,'').trim(); };
+  var first='';
+  if(r==='nyuin'){
+    var md=document.getElementById('miss-date').value, hosp=flat(document.getElementById('miss-hosp').value);
+    if(md){ var d=new Date(md+'T00:00:00'); first+=(d.getMonth()+1)+'月'+d.getDate()+'日より'; }
+    if(hosp) first+=hosp+'に';
+    first+='予測できない入院となったため、当月の居宅訪問によるモニタリングは実施できなかった。';
+  } else {
+    var who=document.getElementById('miss-who').value, byo=flat(document.getElementById('miss-byo').value).replace(/感染$/,'');
+    first=who+'の'+(byo||'感染症')+'感染により、感染拡大防止のため当月の居宅訪問によるモニタリングは実施できなかった。';
+  }
+  var text='＜'+L.docTitle+'＞\n';
+  text+='実施日：'+formatDate(dateEl.value)+'\n';
+  text+='【モニタリング未実施（特段の事情）】\n';
+  text+=first+'\n';
+  text+=flat(aiteEl.value)+'へ'+document.getElementById('miss-how').value+'にて状況を確認した。\n';
+  var naiyo=flat(document.getElementById('miss-naiyo').value);
+  if(naiyo) text+=naiyo+'\n';
+  var kongo=flat(document.getElementById('miss-kongo').value);
+  if(kongo) text+=kongo+'\n';
+  document.getElementById('error-msg').classList.remove('show');
+  document.getElementById('output').value=text;
+  document.getElementById('output-sec').classList.add('show');
+  document.getElementById('output-sec').scrollIntoView({behavior:'smooth', block:'start'});
+  rakurunSay('できたよ！<br>内容を確認してね♪','happy');
+}
 function generate(){
+  if(document.getElementById('miss-on').checked){ clearInvalid(); generateMiss(); return; }
   rakurunSay('よーし、記録文を作るよ！<br>ちょっと待っててね♪','happy');
   clearInvalid();
   let ok = true;
@@ -675,6 +833,9 @@ function generate(){
   }
   text += '面接相手：' + people.join('、') + '\n';
   text += '\n【心身の状況・生活状況】\n' + shinshinText + '\n';
+  if(document.getElementById('taiju-on').checked){
+    text += '\n' + taijuLine(document.getElementById('taiju').value) + '\n';
+  }
   text += '\n【サービスの実施状況】\n' + svcText + '\n';
   if(tankiEl.value.trim()){
     text += '\n【' + L.tanki + '】\n' + tankiEl.value.trim() + '\n';
@@ -764,6 +925,15 @@ function nextClient(){
 
   document.getElementById('henka').value = 'none';
   document.getElementById('shinshin').value = '';
+  document.getElementById('taiju').value = '';
+  document.getElementById('taiju-on').checked = false;
+  toggleTaiju();
+  document.getElementById('miss-on').checked = false;
+  document.querySelector('input[name="miss-reason"][value="nyuin"]').checked = true;
+  ['miss-date','miss-hosp','miss-byo','miss-aite','miss-naiyo','miss-kongo'].forEach(function(id){ document.getElementById(id).value=''; });
+  document.getElementById('miss-who').selectedIndex = 0;
+  document.getElementById('miss-how').selectedIndex = 0;
+  toggleMiss();
   toggleHenkaNote();
 
   document.getElementById('services').innerHTML = '';
@@ -804,8 +974,8 @@ function nextClient(){
   addService();
   addService();
 
-  document.querySelector('.card').addEventListener('input', markDirty);
-  document.querySelector('.card').addEventListener('change', markDirty);
+  document.getElementById('moni-card').addEventListener('input', markDirty);
+  document.getElementById('moni-card').addEventListener('change', markDirty);
 
   window.addEventListener('beforeunload', function(e){
     if(!dirty) return;
@@ -846,6 +1016,40 @@ function saveRecord(){
   b.classList.add('saved'); b.textContent='保存しました';
   rakurunSay('保存できたよ〜♡<br>事務所で忘れず貼り付けてね！','happy');
   setTimeout(function(){ b.classList.remove('saved'); b.textContent='この記録を保存'; },1400);
+}
+function toggleTaiju(){
+  var on=document.getElementById('taiju-on').checked;
+  document.getElementById('taiju-box').style.display = on ? 'block' : 'none';
+}
+function removeSavedTaiju(id){
+  var arr=loadSaved();
+  arr.forEach(function(r){
+    if(r.id!==id) return;
+    r.text=r.text.replace(/\n?^【体重】.*$\n?/m, '\n');
+    r.text=r.text.replace(/\n{3,}/g, '\n\n');
+  });
+  writeSaved(arr); renderSaved();
+  rakurunSay('体重の行を外したよ','happy');
+}
+function taijuLine(v){
+  v = String(v||'').trim().replace(/[０-９．]/g, function(c){ return String.fromCharCode(c.charCodeAt(0)-0xFEE0); }).replace(/kg$/i,'').trim();
+  return v ? '【体重】' + v + 'kg' : '【体重】　kg（後日記入）';
+}
+function updateSavedTaiju(id, val){
+  var arr=loadSaved();
+  arr.forEach(function(r){
+    if(r.id!==id) return;
+    var line=taijuLine(val);
+    if(/^【体重】.*$/m.test(r.text)){
+      r.text=r.text.replace(/^【体重】.*$/m, line);
+    } else if(r.text.indexOf('\n【サービスの実施状況】')>=0){
+      r.text=r.text.replace('\n【サービスの実施状況】', line + '\n\n【サービスの実施状況】');
+    } else {
+      r.text=r.text + '\n' + line;
+    }
+  });
+  writeSaved(arr); renderSaved();
+  rakurunSay('体重を書き足したよ♪','happy');
 }
 function deleteSaved(id){
   var arr=loadSaved().filter(function(r){return r.id!==id;});
@@ -893,10 +1097,214 @@ function renderSaved(){
     btns.appendChild(cb); btns.appendChild(db);
     head.appendChild(t); head.appendChild(btns);
     var body=document.createElement('div'); body.className='rec-body'; body.textContent=r.text;
-    card.appendChild(head); card.appendChild(body);
+    var tw=document.createElement('div'); tw.className='rec-taiju';
+    var tl=document.createElement('span'); tl.textContent='体重を追記';
+    var ti=document.createElement('input'); ti.type='text'; ti.inputMode='decimal'; ti.placeholder='例：52.3';
+    var m=r.text.match(/^【体重】([0-9.]+)kg/m); if(m) ti.value=m[1];
+    var tu=document.createElement('span'); tu.textContent='kg';
+    var tb=document.createElement('button'); tb.type='button'; tb.textContent='反映';
+    tb.addEventListener('click',function(){ updateSavedTaiju(r.id, ti.value); });
+    var hasT=/^【体重】/m.test(r.text);
+    if(hasT){
+      var tx=document.createElement('button'); tx.type='button'; tx.className='rec-taiju-off'; tx.textContent='体重を外す';
+      tx.addEventListener('click',function(){ removeSavedTaiju(r.id); });
+      tw.appendChild(tl); tw.appendChild(ti); tw.appendChild(tu); tw.appendChild(tb); tw.appendChild(tx);
+    } else {
+      var ta=document.createElement('button'); ta.type='button'; ta.textContent='＋体重を付ける';
+      ta.addEventListener('click',function(){
+        tw.innerHTML=''; tw.appendChild(tl); tw.appendChild(ti); tw.appendChild(tu); tw.appendChild(tb); ti.focus();
+      });
+      tw.appendChild(ta);
+    }
+    card.appendChild(head); card.appendChild(body); card.appendChild(tw);
     list.appendChild(card);
   });
 }
+
+// ===== 要支援の評価（介護予防サービス評価表） =====
+var H_CHIPS_OK = ['サービスを計画通り利用できている。','体調は安定している。','自宅でも運動を続けられている。'];
+var H_CHIPS_NG = ['体調不良による休みがあった。','痛みの増強がみられた。','入院により利用が中断した。'];
+var H_CHIPS_CAUSE = ['体調の変動により、サービスの利用が安定しなかったため。','痛みにより、運動の継続が難しかったため。','入院により、サービスの利用が中断したため。'];
+var H_REASONS = ['現在の状態を維持するため','サービスを中止すると、身体機能の低下が予測されるため','閉じこもりを防ぎ、人との交流を保つため','本人が継続を希望しているため','目標は未達成だが、期間を延ばせば達成が見込めるため'];
+var hGoalSeq = 0;
+
+function showHyoka(){
+  rakurunSay('評価の日だね！<br>目標を1本ずつ貼ってね♪','happy');
+  ['tab-kaigo','tab-yoshien'].forEach(function(id){ var t=document.getElementById(id); t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+  var th=document.getElementById('tab-hyoka'); th.classList.add('active'); th.setAttribute('aria-selected','true');
+  document.getElementById('moni-card').style.display='none';
+  document.getElementById('hyoka-card').style.display='block';
+  if(!document.querySelector('#h-goals .hg')) addGoal();
+}
+function hideHyoka(){
+  var th=document.getElementById('tab-hyoka'); th.classList.remove('active'); th.setAttribute('aria-selected','false');
+  document.getElementById('moni-card').style.display='block';
+  document.getElementById('hyoka-card').style.display='none';
+}
+function hFlat(s){ return String(s||'').replace(/\r?\n+/g,'').replace(/^\s+|\s+$/g,''); }
+function hDate(v){ if(!v) return ''; var d=new Date(v+'T00:00:00'); return d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'; }
+function hPeriod(){
+  var a=hDate(document.getElementById('h-from').value), b=hDate(document.getElementById('h-to').value);
+  if(!a && !b) return '';
+  return a+'〜'+b;
+}
+function hConv(goal, ok){
+  var g=hFlat(goal).replace(/[。．.\s]+$/,'');
+  if(!g) return '';
+  var dict=/[うくすつぬふむるぐぶ]$/, sahen=/(維持|継続|向上|改善|参加|予防|軽減|確保|実施|利用|習慣化|安定)$/;
+  if(ok){
+    if(/できる$/.test(g)) return g.replace(/できる$/,'できている。');
+    if(/ようになる$/.test(g)) return g.replace(/ようになる$/,'ようになっている。');
+    if(/ない$/.test(g)) return g+'状態を保てている。';
+    if(dict.test(g)) return g+'ことができている。';
+    if(sahen.test(g)) return g+'できている。';
+    return '「'+g+'」について、達成できている。';
+  } else {
+    if(/できる$/.test(g)) return g.replace(/できる$/,'できていない。');
+    if(/ようになる$/.test(g)) return g.replace(/ようになる$/,'ようにはなっていない。');
+    if(/ない$/.test(g)) return g+'状態を保てていない。';
+    if(dict.test(g)) return g+'ことができていない。';
+    if(sahen.test(g)) return g+'できていない。';
+    return '「'+g+'」について、達成には至っていない。';
+  }
+}
+function hChipHtml(list, cls){
+  return list.map(function(t){ return '<button type="button" class="h-chip '+cls+'" data-text="'+esc(t)+'">'+esc(t.replace(/。$/,''))+'</button>'; }).join('');
+}
+function hOutHtml(cls, ph){
+  return '<div class="h-out"><textarea class="h-auto '+cls+'" placeholder="'+ph+'"></textarea><div class="h-out-btns"><button type="button" class="h-copy">コピー</button><button type="button" class="h-redo">作り直す</button></div></div>';
+}
+function addGoal(){
+  hGoalSeq++;
+  var n=hGoalSeq;
+  var box=document.createElement('div'); box.className='hg';
+  box.innerHTML=
+    '<div class="hg-head"><span class="hg-title"></span><button type="button" class="hg-del">この目標を消す</button></div>'+
+    '<label>目標（予防プランから貼り付け）</label>'+
+    '<div class="h-out"><textarea class="hg-goal" placeholder="例：週2回デイサービスに通い、足の力を保つ"></textarea><div class="h-out-btns"><button type="button" class="h-copy">コピー</button></div></div>'+
+    '<label>評価期間</label>'+
+    '<div class="h-out"><input type="text" class="hg-period" readonly placeholder="上の評価期間が入ります"><div class="h-out-btns"><button type="button" class="h-copy">コピー</button></div></div>'+
+    '<label>目標達成／未達成</label>'+
+    '<div class="check-inline h-seg"><label><input type="radio" name="hres'+n+'" value="達成" checked>達成</label><label><input type="radio" name="hres'+n+'" value="未達成">未達成</label>'+
+    '<div class="h-out-btns" style="margin-left:auto"><button type="button" class="h-copy hg-res-copy">コピー</button></div></div>'+
+    '<label>目標達成状況</label>'+
+    '<div class="h-chips hg-chips-ok">'+hChipHtml(H_CHIPS_OK,'')+'</div>'+
+    '<div class="h-chips hg-chips-ng" style="display:none">'+hChipHtml(H_CHIPS_NG,'')+'</div>'+
+    hOutHtml('hg-jokyo','目標を貼ると自動で入ります')+
+    '<div class="hg-ngbox" style="display:none">'+
+      '<label>目標達成しない原因（本人・家族の意見）</label>'+
+      '<div class="h-out"><textarea class="hg-cause1" placeholder="例：本人「寒くなって膝が痛み、出かけるのがおっくう」"></textarea><div class="h-out-btns"><button type="button" class="h-copy">コピー</button></div></div>'+
+      '<label>目標達成しない原因（計画作成者の評価）</label>'+
+      '<div class="h-chips hg-chips-cause">'+hChipHtml(H_CHIPS_CAUSE,'')+'</div>'+
+      hOutHtml('hg-cause2','ボタンを押すか、直接書いてください')+
+    '</div>'+
+    '<label>今後の方針</label>'+
+    '<div class="check-inline h-seg"><label><input type="radio" name="hpol'+n+'" value="継続" checked>継続</label><label><input type="radio" name="hpol'+n+'" value="変更">変更</label><label><input type="radio" name="hpol'+n+'" value="終了">終了</label></div>'+
+    '<div class="h-chips hg-chips-reason">'+hChipHtml(H_REASONS,'')+'</div>'+
+    '<input type="text" class="hg-reason-free" placeholder="ほかの理由があれば（例：転倒の不安が続いているため）">'+
+    hOutHtml('hg-hoshin','理由を選ぶと「〜のため、継続が必要。」の形で入ります');
+  document.getElementById('h-goals').appendChild(box);
+  box.querySelector('.hg-period').value=hPeriod();
+  hRenumber(); hUpdate(box); hUpdateAll();
+  return box;
+}
+function hRenumber(){
+  var list=document.querySelectorAll('#h-goals .hg');
+  for(var i=0;i<list.length;i++){ list[i].querySelector('.hg-title').textContent='目標'+(i+1); }
+}
+function hSel(box, sel){ var c=[]; box.querySelectorAll(sel+' .h-chip.on').forEach(function(b){ c.push(b.getAttribute('data-text')); }); return c; }
+function hSetAuto(el, v){ if(el.dataset.manual!=='1') el.value=v; }
+function hUpdate(box){
+  var ok = box.querySelector('input[name^="hres"]:checked').value==='達成';
+  box.querySelector('.hg-chips-ok').style.display = ok?'':'none';
+  box.querySelector('.hg-chips-ng').style.display = ok?'none':'';
+  box.querySelector('.hg-ngbox').style.display = ok?'none':'block';
+  var goalSentence=hConv(box.querySelector('.hg-goal').value, ok);
+  var jokyo = ok ? goalSentence + hSel(box,'.hg-chips-ok').join('') : hSel(box,'.hg-chips-ng').join('') + goalSentence;
+  hSetAuto(box.querySelector('.hg-jokyo'), jokyo);
+  hSetAuto(box.querySelector('.hg-cause2'), hSel(box,'.hg-chips-cause').join(''));
+  var pol=box.querySelector('input[name^="hpol"]:checked').value;
+  var rs=hSel(box,'.hg-chips-reason');
+  var free=hFlat(box.querySelector('.hg-reason-free').value).replace(/[。、]+$/,'');
+  if(free){ if(!/ため$/.test(free)) free+='ため'; rs.push(free); }
+  var tail = pol==='継続' ? '継続が必要。' : pol==='変更' ? 'プランの見直しが必要。' : '終了とする。';
+  var hoshin = rs.length ? rs.join('、また') + '、' + tail : (pol==='継続' ? '継続とする。' : pol==='変更' ? 'プランの見直しを行う。' : '終了とする。');
+  hSetAuto(box.querySelector('.hg-hoshin'), hoshin);
+}
+function hSougouAuto(){
+  var boxes=document.querySelectorAll('#h-goals .hg'); if(!boxes.length) return '';
+  var c={継続:0,変更:0,終了:0}, ng=0;
+  boxes.forEach(function(b){ c[b.querySelector('input[name^="hpol"]:checked').value]++; if(b.querySelector('input[name^="hres"]:checked').value==='未達成') ng++; });
+  if(c['変更']>0) return '目標の一部に見直しが必要なため、アセスメントを行い、プランを見直す。';
+  if(c['終了']===boxes.length) return '各目標とも達成されたため、サービスを終了する。';
+  if(c['終了']>0) return '達成された目標は終了とし、ほかの目標は現在のサービスを継続して状態の維持を図る。';
+  if(ng>0) return '未達成の目標があるが、現在のサービスを継続することで達成が見込めるため、継続とする。';
+  return '各目標とも現在のサービスを継続し、状態の維持を図る。';
+}
+function hUpdateAll(){
+  hSetAuto(document.getElementById('h-sougou'), hSougouAuto());
+  var lines=['＜介護予防サービス評価＞'];
+  var p=hPeriod(); if(p) lines.push('評価期間：'+p);
+  document.querySelectorAll('#h-goals .hg').forEach(function(b,i){
+    var res=b.querySelector('input[name^="hres"]:checked').value;
+    lines.push('');
+    lines.push('【目標'+(i+1)+'】'+hFlat(b.querySelector('.hg-goal').value));
+    lines.push('結果：'+res);
+    lines.push('目標達成状況：'+hFlat(b.querySelector('.hg-jokyo').value));
+    if(res==='未達成'){
+      lines.push('目標達成しない原因（本人・家族の意見）：'+hFlat(b.querySelector('.hg-cause1').value));
+      lines.push('目標達成しない原因（計画作成者の評価）：'+hFlat(b.querySelector('.hg-cause2').value));
+    }
+    lines.push('今後の方針：'+hFlat(b.querySelector('.hg-hoshin').value));
+  });
+  var s=hFlat(document.getElementById('h-sougou').value);
+  if(s){ lines.push(''); lines.push('【総合的な方針】'+s); }
+  document.getElementById('h-all').value=lines.join('\n');
+}
+function hCopyText(text, btn){
+  var done=function(){ var o=btn.textContent; btn.classList.add('copied'); btn.textContent='コピー済'; setTimeout(function(){ btn.classList.remove('copied'); btn.textContent=o; },1300); };
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopyText(text, done); }); }
+  else fallbackCopyText(text, done);
+}
+function copyHyokaAll(btn){ hUpdateAll(); hCopyText(document.getElementById('h-all').value, btn); rakurunSay('経過記録に貼ってね♪','happy'); }
+function redoSougou(){ var el=document.getElementById('h-sougou'); el.dataset.manual=''; hUpdateAll(); }
+function clearHyoka(){
+  if(!confirm('評価の入力をクリアして、次の利用者を始めますか？\n（この操作は元に戻せません）')) return;
+  document.getElementById('h-goals').innerHTML='';
+  document.getElementById('h-sougou').dataset.manual='';
+  hGoalSeq=0; addGoal();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+(function hInit(){
+  var card=document.getElementById('hyoka-card');
+  card.addEventListener('click', function(e){
+    var t=e.target;
+    if(t.classList.contains('h-chip')){ t.classList.toggle('on'); var b=t.closest('.hg'); if(b){ var o=b.querySelector(t.parentNode.classList.contains('hg-chips-cause')?'.hg-cause2':t.parentNode.classList.contains('hg-chips-reason')?'.hg-hoshin':'.hg-jokyo'); o.dataset.manual=''; hUpdate(b);} hUpdateAll(); return; }
+    if(t.classList.contains('hg-del')){ if(document.querySelectorAll('#h-goals .hg').length<=1){ alert('目標は1つ以上必要です。'); return; } if(confirm('この目標を消しますか？')){ t.closest('.hg').remove(); hRenumber(); hUpdateAll(); } return; }
+    if(t.classList.contains('h-redo')){ var b2=t.closest('.hg'); var ta=t.closest('.h-out').querySelector('textarea'); ta.dataset.manual=''; if(b2) hUpdate(b2); hUpdateAll(); return; }
+    if(t.classList.contains('h-copy')){
+      var txt;
+      if(t.dataset.target) txt=document.getElementById(t.dataset.target).value;
+      else if(t.classList.contains('hg-res-copy')) txt=t.closest('.hg').querySelector('input[name^="hres"]:checked').value;
+      else { var f=t.closest('.h-out').querySelector('textarea,input'); txt=f.value; }
+      hCopyText(hFlat(txt), t); return;
+    }
+  });
+  card.addEventListener('input', function(e){
+    var t=e.target; markDirty();
+    if(t.classList.contains('h-auto')) t.dataset.manual='1';
+    if(t.id==='h-from'||t.id==='h-to'){ card.querySelectorAll('.hg-period').forEach(function(x){ x.value=hPeriod(); }); }
+    var b=t.closest('.hg'); if(b && !t.classList.contains('h-auto')) hUpdate(b);
+    hUpdateAll();
+  });
+  card.addEventListener('change', function(e){
+    var t=e.target; markDirty();
+    if(t.id==='h-from'||t.id==='h-to'){ card.querySelectorAll('.hg-period').forEach(function(x){ x.value=hPeriod(); }); }
+    var b=t.closest('.hg'); if(b && t.type==='radio'){ b.querySelectorAll('.h-auto').forEach(function(x){ x.dataset.manual=''; }); hUpdate(b); }
+    hUpdateAll();
+  });
+})();
+
 document.addEventListener('DOMContentLoaded', renderSaved);
 renderSaved();
 
