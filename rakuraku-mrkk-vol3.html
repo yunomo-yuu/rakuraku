@@ -1159,7 +1159,7 @@ function hConv(goal, ok){
     if(/する$/.test(g)) return g.replace(/する$/,'している。');
     if(ichi.test(g)) return g.replace(/る$/,'ている。');
     if(dict.test(g)) return g+'ことができている。';
-    if(sahen.test(g)) return g+'できている。';
+    if(sahen.test(g)) return g+'ができている。';
     return '「'+g+'」について、達成できている。';
   } else {
     if(/できる$/.test(g)) return g.replace(/できる$/,'できていない。');
@@ -1168,7 +1168,7 @@ function hConv(goal, ok){
     if(/する$/.test(g)) return g.replace(/する$/,'していない。');
     if(ichi.test(g)) return g.replace(/る$/,'ていない。');
     if(dict.test(g)) return g+'ことができていない。';
-    if(sahen.test(g)) return g+'できていない。';
+    if(sahen.test(g)) return g+'ができていない。';
     return '「'+g+'」について、達成には至っていない。';
   }
 }
