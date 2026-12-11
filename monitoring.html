@@ -1196,11 +1196,11 @@ function hUpdate(box){
 }
 function hSougouAuto(){
   var boxes=document.querySelectorAll('#h-goals .hg'); if(!boxes.length) return '';
-  var c={継続:0,変更:0,終了:0}, ng=0;
-  boxes.forEach(function(b){ c[b.querySelector('input[name^="hpol"]:checked').value]++; if(b.querySelector('input[name^="hres"]:checked').value==='未達成') ng++; });
+  var c={継続:0,変更:0,終了:0}, ng=0, endNg=0;
+  boxes.forEach(function(b){ var pol=b.querySelector('input[name^="hpol"]:checked').value, res=b.querySelector('input[name^="hres"]:checked').value; c[pol]++; if(res==='未達成'){ ng++; if(pol==='終了') endNg++; } });
   if(c['変更']>0) return '目標の一部に見直しが必要なため、アセスメントを行い、プランを見直す。';
-  if(c['終了']===boxes.length) return '各目標とも達成されたため、サービスを終了する。';
-  if(c['終了']>0) return '達成された目標は終了とし、ほかの目標は現在のサービスを継続して状態の維持を図る。';
+  if(c['終了']===boxes.length) return endNg ? '各目標の評価を踏まえ、サービスを終了する。' : '各目標とも達成されたため、サービスを終了する。';
+  if(c['終了']>0) return endNg ? '一部の目標は終了とし、ほかの目標は現在のサービスを継続する。' : '達成された目標は終了とし、ほかの目標は現在のサービスを継続して状態の維持を図る。';
   if(ng>0) return '未達成の目標があるが、現在のサービスを継続することで達成が見込めるため、継続とする。';
   return '各目標とも現在のサービスを継続し、状態の維持を図る。';
 }
@@ -1235,6 +1235,8 @@ function clearHyoka(){
   if(!confirm('評価の入力をクリアして、次の利用者を始めますか？\n（この操作は元に戻せません）')) return;
   document.getElementById('h-goals').innerHTML='';
   document.getElementById('h-sougou').dataset.manual='';
+  document.getElementById('h-from').value='';
+  document.getElementById('h-to').value='';
   hGoalSeq=0; addGoal();
   window.scrollTo({top:0, behavior:'smooth'});
 }
